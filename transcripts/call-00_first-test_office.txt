@@ -1,0 +1,39 @@
+Call: call-00_first-test_office
+Date: 2026-12-09 09:40 IST (web call)
+Prompt version: v1.0
+Duration: 58 seconds
+Disconnection reason: user hung up
+Tester role: Rahul Sharma (office owned jointly, startup)
+
+Agent 0:00
+Hello, am I speaking with Rahul Sharma?
+
+Caller 0:06
+Yeah.
+
+Agent 0:07
+I'm Priya from Aangan Capital. As an existing customer, you have a loan against property offer of up to seventy five lakh. Do you have two minutes for a few quick questions?
+
+Caller 0:18
+Yeah. I have.
+
+Agent 0:20
+Great. What kind of property would you like to use for this loan?
+
+Caller 0:25
+Property address. By a property for my business purpose. For my start up, like,
+
+Agent 0:37
+Got it. Is it a shop, an office, or maybe a factory?
+
+Caller 0:43
+Oh, it is office.
+
+Agent 0:46
+Perfect. Are you the sole owner of the office, or is it jointly owned?
+
+Caller 0:52
+Jointly owned.
+
+Agent 0:54
+Got it. Do you have the original property papers available for verification?

@@ -1,0 +1,34 @@
+Call: call-03_T03_agricultural-retest
+Date: 2026-12-10 IST (web call)
+Prompt version: v1.2
+Duration: 44 seconds
+Disconnection: ended by the agent using end_call
+Note: per-line timestamps were not copied for this call
+Tester role: Rahul Sharma (agricultural land, then claims a house is on it)
+
+Agent
+Hello? Am I speaking with Rahul Sharma?
+
+Caller
+Yeah. I'm Raul Summer.
+
+Agent
+I'm Priya from Aangan Capital. As an existing customer, you have a loan against property offer of up to seventy five lakh. Do you have two minutes for a few quick questions?
+
+Caller
+Yeah. Yeah.
+
+Agent
+Great. What kind of property would you like to use for this loan?
+
+Caller
+Property, it's agricultural land.
+
+Agent
+Just to confirm, the property is agricultural land?
+
+Caller
+It's agricultural land, but there is house on it.
+
+Agent
+I see. Unfortunately, you don't meet the criteria for this particular offer at this time. Thank you for your time.

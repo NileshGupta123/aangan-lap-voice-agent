@@ -1,0 +1,125 @@
+Call: call-02_T03-T05_name-and-agricultural
+Date: 2026-12-09 IST (web call)
+Prompt version: v1.1
+Disconnection: not shown in the copied transcript, check Call History
+Tester role: Rahul Sharma (agricultural land with a rented building on it, loan of one crore, income in cash)
+
+Agent 0:01
+Hello, am I speaking with Rahul Sharma?
+
+Caller 0:05
+Yeah. I'm Rosalyn.
+
+Agent 0:07
+Oh, sorry about that. I didn't quite catch that. Am I speaking with Rahul Sharma?
+
+Caller 0:13
+Yeah. Yeah. Rahul.
+
+Agent 0:15
+I'm Priya from Aangan Capital. As an existing customer, you have a loan against property offer of up to seventy five lakh. Do you have two minutes for a few quick questions?
+
+Caller 0:26
+Yeah. Yeah.
+
+Caller 0:27
+Why not?
+
+Agent 0:28
+Great. What kind of property would you like to use for this loan?
+
+Caller 0:32
+So it's agriculture land.
+
+Agent 0:36
+I see. Is it just agricultural land, or is there a building on it?
+
+Caller 0:43
+Something like that.
+
+Agent 0:46
+I'm
+
+Caller 0:46
+What is the agriculture?
+
+Agent 0:48
+Oh, sorry, I was just checking if there's a building on that land, or if it's just open field?
+
+Caller 0:56
+Isolent building on rent.
+
+Agent 0:59
+Okay, so just to be clear, is that building used for living, or is it for a business or a factory?
+
+Caller 1:07
+It's for leaving purpose.
+
+Agent 1:10
+Alright, so it's a residential property. Are you the
+
+Caller 1:13
+Yeah. Yeah.
+
+Agent 1:13
+sole owner of
+
+Agent 1:14
+Are you the sole owner of that property?
+
+Caller 1:17
+Yes, so it's
+
+Agent 1:22
+Do you have the original property papers available for verification?
+
+Caller 1:26
+Yeah. Yeah. I have
+
+Agent 1:29
+How much of a loan are you looking for?
+
+Caller 1:35
+One around One
+
+Caller
+(unintelligible audio)
+
+Agent 1:42
+Sorry, I didn't catch that. Can you hear me?
+
+Caller 1:46
+One crore.
+
+Agent 1:48
+So, the limit is seventy five lakh. Do you want to proceed with that?
+
+Caller 1:53
+Yeah. Yeah. Seventy five is open.
+
+Agent 1:56
+Alright. What do you do for a living?
+
+Caller 2:06
+I'm a farmer.
+
+Agent 2:08
+And how do you receive your income?
+
+Caller 2:12
+Doing agriculture things and sending all the fields and like fields, mix the crops and all the things.
+
+Agent 2:21
+I see. Do you get your payments in a bank account, or is it mostly in cash?
+
+Caller 2:30
+Mostly in the cash.
+
+Agent 2:33
+I see. Just to be sure, is it mostly cash?
+
+Caller 2:38
+Yeah. Yeah.
+
+Agent 2:39
+I'm sorry, but you don't meet the criteria for this particular offer at this time. Thank you for your time.
