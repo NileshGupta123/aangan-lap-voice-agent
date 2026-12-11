@@ -1,0 +1,33 @@
+Call: call-04_T08_existing-loan
+Date: 2026-12-11 IST (web call)
+Prompt version: v1.2
+Disconnection: check Call History (not shown in the copied transcript)
+Note: per-line timestamps were not copied for this call
+Tester role: Rahul Sharma (flat in own name with a home loan already running on it)
+
+Agent
+Hello, am I speaking with Rahul Sharma?
+
+Caller
+Yeah. I'm Rahul Swammer.
+
+Agent
+I'm Priya from Aangan Capital. As an existing customer, you have a loan against property offer of up to seventy five lakh. Do you have two minutes for a few quick questions?
+
+Caller
+Yeah. Yeah. Go ahead.
+
+Agent
+Great. What kind of property would you like to use for this loan?
+
+Caller
+This property is basically which is I have to be buying a flat on that.
+
+Agent
+Got it. Just to be clear, is it a flat that you already own?
+
+Caller
+Yeah. Aflat is my name. And there's already a home loan running on it.
+
+Agent
+Right, so a loan transfer specialist will contact you shortly to discuss this. Thanks for your time.

@@ -1,0 +1,141 @@
+Call: call-05_T07_tenure-out-of-range
+Date: 2026-12-11 IST (web call)
+Prompt version: v1.2
+Disconnection: check Call History (not shown in the copied transcript)
+Note: per-line timestamps were not copied for this call
+Tester role: Rahul Sharma (flat in own name, sole owner, fifty lakh, asks for twenty years and then picks four years)
+
+Agent
+Hello, am I speaking with Rahul Sharma?
+
+Caller
+Yeah. Yeah. I'm Rahul Son.
+
+Agent
+I'm Priya from Aangan Capital. As an existing customer, you have a loan against property offer of up to seventy five lakh. Do you have two minutes for a few quick questions?
+
+Caller
+Yeah. Yeah. I have.
+
+Caller
+Let's start.
+
+Agent
+Great. What kind of property would you like to use for this loan?
+
+Caller
+For this loan, I have to make my flat on that. So
+
+Agent
+Got it. Are you the sole owner of the flat, or is it jointly owned?
+
+Caller
+No. I'm the sole owner of this.
+
+Caller
+That flat is a mine
+
+Agent
+Understood. Do you have the original property papers available for verification?
+
+Caller
+Yeah. Yeah. I have
+
+Agent
+Right. How much of a loan are you looking for?
+
+Caller
+I'm looking for around fifty lakh.
+
+Agent
+Okay. What do you do for a living, and is your income credited to your bank account?
+
+Caller
+Yeah.
+
+Agent
+Could you tell me what you do for a living?
+
+Caller
+So, actually, I have sell the properties and other things, and my market value is around one crore. And tender for twenty years. So So
+
+Agent
+I see. What exactly do you do for a living?
+
+Caller
+nothing.
+
+Caller
+I
+
+Caller
+And because
+
+Agent
+Go ahead.
+
+Caller
+I work on I work on multiple things, like property sale and other things also.
+
+Agent
+Got it. Since you mentioned twenty years, I should let you know our tenure range is three to fifteen years. Would one of those work for you?
+
+Caller
+Yeah. Yeah.
+
+Agent
+Which one would you prefer?
+
+Caller
+Hard to hear.
+
+Caller
+Is enough.
+
+Agent
+No problem.
+
+Caller
+Two year
+
+Agent
+Two years is actually a bit too short. Our range is three to fifteen years. Would something in that window work for you?
+
+Caller
+Yeah. Yeah.
+
+Agent
+Which one would you prefer?
+
+Caller
+Uh, four to five.
+
+Agent
+Four to five years, right?
+
+Caller
+Yeah.
+
+Caller
+Let's go with
+
+Agent
+Can you hear me?
+
+Caller
+Yeah. Yeah. I'm here.
+
+Agent
+Just to be sure, would you prefer four or five years for the tenure?
+
+Caller
+Yeah. Yeah.
+
+Agent
+Which one? Four or five?
+
+Caller
+Four year. Four year.
+
+Agent
+Got it. A senior loan expert will call you back shortly with the exact interest rates. Thanks for your time.
