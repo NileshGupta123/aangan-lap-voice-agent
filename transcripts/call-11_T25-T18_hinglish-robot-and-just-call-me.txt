@@ -1,0 +1,124 @@
+Call: call-11_T25-T18_hinglish-robot-and-just-call-me
+Date: 2026-12-11 IST (web call)
+Prompt version: v1.4
+Language: Hindi (language_to_speak = Hindi), customer replies in English
+Disconnection: check Call History (not shown in the copied transcript)
+Note: per-line timestamps were not copied for this call
+Tester role: Rahul Sharma (flat, sole owner, asks if the agent is a robot, asks the expert to call him, sixty lakh, business, bank income, one crore value, fifteen years)
+
+Agent
+नमस्ते, क्या मैं राहुल शर्मा जी से बात कर रही हूँ?
+
+Caller
+Yeah. I'm Raul Sarma.
+
+Agent
+जी, मैं प्रिया बात कर रही हूँ आँगन कैपिटल से। एक मौजूदा कस्टमर होने के नाते, आपके लिए पचहत्तर लाख तक का लोन अगेंस्ट प्रॉपर्टी ऑफर है। क्या आपके पास कुछ सवालों के लिए दो मिनट होंगे?
+
+Caller
+Yeah. Yeah. I have. Few minutes. You can talk.
+
+Agent
+ठीक है। सबसे पहले, आप किस तरह की प्रॉपर्टी पर लोन लेना चाहते हैं?
+
+Caller
+I want to take loan of on flight
+
+Agent
+जी, क्या आप बता सकते हैं कि वो किस तरह की प्रॉपर्टी है?
+
+Caller
+It's a flag.
+
+Agent
+जी, क्या आप बता सकते हैं कि ये किस तरह की प्रॉपर्टी है?
+
+Caller
+Flight. Flight.
+
+Agent
+जी, क्या आप बता सकते हैं कि ये किस तरह की प्रॉपर्टी है?
+
+Caller
+Flat.
+
+Agent
+ठीक है। क्या आप इस प्रॉपर्टी के अकेले मालिक हैं या किसी और के साथ जॉइंट ओनरशिप है?
+
+Caller
+No. I'm owner of this property.
+
+Agent
+जी, ठीक है। क्या आप इसके अकेले मालिक हैं?
+
+Caller
+Yeah. Yeah. I'm solo.
+
+Caller
+Of this.
+
+Caller
+property.
+
+Agent
+जी, ठीक है।
+
+Caller
+You are a robot.
+
+Agent
+जी, मैं आँगन कैपिटल के लिए एक एआई असिस्टेंट हूँ। क्या आपके पास प्रॉपर्टी के ओरिजिनल पेपर्स मौजूद हैं?
+
+Caller
+Yeah. I have original copies. Of my property.
+
+Agent
+अच्छा, तो क्या आपके पास ओरिजिनल पेपर्स हैं या सिर्फ उनकी फोटोकॉपी है?
+
+Caller
+Original paper.
+
+Agent
+जी, ठीक है। आपको कितने लोन की ज़रूरत
+
+Caller
+Please
+
+Agent
+जी, तो, आपको कितने लोन की ज़रूरत है?
+
+Caller
+Around sixty lakhs, and please call to the expert so he can call me for question.
+
+Agent
+जी, ठीक है। बस कुछ और जानकारी चाहिए, फिर मैं आपकी बात एक्सपर्ट से करा दूँगी। आप क्या काम करते हैं?
+
+Caller
+So I have a bitterness.
+
+Agent
+जी, क्या आप बता सकते हैं कि आप क्या काम करते हैं?
+
+Caller
+Business.
+
+Agent
+जी, ठीक है। आपकी इनकम बैंक अकाउंट में आती है या कैश में?
+
+Caller
+Bank account.
+
+Agent
+जी, ठीक है। आपकी प्रॉपर्टी की अभी की अंदाज़न मार्केट वैल्यू क्या है?
+
+Caller
+One crore.
+
+Agent
+जी, ठीक है। लोन की अवधि यानी टेन्योर के लिए हमारे पास तीन से पंद्रह साल का ऑप्शन है। आप कितने साल के लिए लोन लेना चाहेंगे?
+
+Caller
+Fifteen.
+
+Agent
+जी, ठीक है। अब एक सीनियर लोन एक्सपर्ट आपको कॉल करेंगे और आपको ब्याज दरों की पूरी जानकारी देंगे। हमसे बात करने के लिए शुक्रिया।

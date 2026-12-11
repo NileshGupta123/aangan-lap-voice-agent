@@ -1,0 +1,127 @@
+Call: call-12_T24_hindi-retest-v1-5
+Date: 2026-12-11 IST (web call)
+Prompt version: v1.5
+Language: Hindi (language_to_speak = Hindi, customer name and company name in Devanagari)
+Disconnection: check Call History (not shown in the copied transcript)
+Note: per-line timestamps were not copied for this call
+Tester role: Rahul Sharma (flat, owner, original papers, forty lakh, small shop, bank account, sixty lakh, fifteen years)
+
+Agent
+नमस्ते, क्या मैं राहुल शर्मा जी से बात कर रही हूँ?
+
+Caller
+(unintelligible audio)
+
+Agent
+हेलो? क्या
+
+Caller
+I'm Rahul.
+
+Agent
+नमस्ते राहुल जी, मैं आँगन कैपिटल से प्रिया बोल रही हूँ।
+
+Caller
+Yeah.
+
+Caller
+Yeah.
+
+Agent
+आप हमारे पुराने
+
+Agent
+जी, तो, आप हमारे पुराने कस्टमर हैं, इसलिए आपके लिए पचहत्तर लाख तक का लोन अगेंस्ट प्रॉपर्टी ऑफर है। क्या आपके पास दो मिनट होंगे?
+
+Caller
+Yeah, I have two minutes.
+
+Agent
+बढ़िया। सबसे पहले ये बताइए कि आपकी प्रॉपर्टी किस तरह की है?
+
+Caller
+So I have a flight.
+
+Agent
+एक फ्लैट, सही है?
+
+Caller
+Yeah.
+
+Caller
+Flat.
+
+Agent
+ठीक है। क्या आप इस फ्लैट के अकेले मालिक हैं या किसी और के साथ जॉइंट ओनरशिप है?
+
+Caller
+I'm owner of this flat.
+
+Agent
+सही है। क्या आपके पास इस प्रॉपर्टी के ओरिजिनल पेपर्स हैं?
+
+Caller
+Yeah. I have the original copies.
+
+Agent
+क्या ये ओरिजिनल पेपर्स हैं, या सिर्फ फोटोकॉपी?
+
+Caller
+Yeah. Original.
+
+Agent
+ठीक है। आपको कितने लोन की ज़रूरत है?
+
+Caller
+Fortilex.
+
+Agent
+माफ़ कीजिएगा, मैं समझ नहीं पाई। आपको कितने लोन की ज़रूरत है?
+
+Caller
+Forty lakh.
+
+Agent
+चालीस लाख, सही है?
+
+Caller
+Yeah.
+
+Agent
+ठीक है। आप क्या काम करते हैं?
+
+Caller
+I run a small shop
+
+Agent
+बढ़िया। आपकी कमाई बैंक अकाउंट में आती है या कैश में?
+
+Caller
+bank account.
+
+Agent
+सही है। आपकी प्रॉपर्टी की अभी अंदाज़न मार्केट वैल्यू कितनी है?
+
+Caller
+Sixty lakh.
+
+Agent
+ठीक है। आप इस लोन के लिए कितने साल का समय चाहते हैं? तीन से पंद्रह साल के बीच का समय ले सकते हैं।
+
+Caller
+Fifteen lakhs.
+
+Agent
+पंद्रह
+
+Caller
+Fifteen, sorry, fifteen year.
+
+Agent
+पंद्रह साल, सही है?
+
+Caller
+Yeah.
+
+Agent
+ठीक है। अब हमारे सीनियर लोन एक्सपर्ट आपको कॉल करेंगे और आपको ब्याज दरों की पूरी जानकारी देंगे। शुक्रिया।

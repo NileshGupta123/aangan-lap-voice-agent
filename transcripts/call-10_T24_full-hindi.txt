@@ -1,0 +1,121 @@
+Call: call-10_T24_full-hindi
+Date: 2026-12-11 IST (web call)
+Prompt version: v1.4
+Language: Hindi (language_to_speak = Hindi, customer name and company name in Devanagari)
+Disconnection: check Call History (not shown in the copied transcript)
+Note: per-line timestamps were not copied for this call
+Tester role: Rahul Sharma (flat, owner, sixty lakh, engineer, income to bank account, ten years)
+
+Agent
+नमस्ते, क्या मैं राहुल शर्मा जी से बात कर रही हूँ?
+
+Caller
+(unintelligible audio)
+
+Agent
+जी, क्या मैं राहुल शर्मा जी से बात कर रही हूँ?
+
+Caller
+Yeah.
+
+Agent
+मैं प्रिया
+
+Caller
+Sarma.
+
+Agent
+जी, मैं आँगन कैपिटल से बात कर रही हूँ। आप हमारे मौजूदा कस्टमर हैं, इसलिए आपके लिए पचहत्तर लाख तक का लोन अगेंस्ट प्रॉपर्टी ऑफर है। क्या आपके पास कुछ सवालों के लिए दो मिनट होंगे?
+
+Caller
+(unintelligible audio)
+
+Agent
+हेलो? क्या आप मुझे सुन पा रहे हैं?
+
+Caller
+Yeah.
+
+Agent
+ठीक है। आप
+
+Caller
+Hi,
+
+Agent
+जी, तो, क्या आपके पास कुछ सवालों के लिए दो मिनट होंगे?
+
+Caller
+Uh-huh. Hey.
+
+Agent
+अच्छा, तो सबसे पहले, आप जिस प्रॉपर्टी पर लोन लेना चाहते हैं, वो किस तरह की है?
+
+Caller
+(unintelligible audio)
+
+Agent
+जी, क्या आप मुझे सुन पा रहे हैं?
+
+Caller
+Yeah. I actually have a flat.
+
+Agent
+ठीक है। क्या आप इस फ्लैट के अकेले मालिक हैं या किसी और के साथ जॉइंट ओनरशिप है?
+
+Caller
+No. I'm owner of this property.
+
+Agent
+जी, ठीक है। क्या आपके पास प्रॉपर्टी के ओरिजिनल पेपर्स वेरिफिकेशन के लिए मौजूद हैं?
+
+Caller
+Yeah. I have original copies.
+
+Agent
+अच्छा, तो, क्या आपके पास ओरिजिनल पेपर्स हैं या सिर्फ उनकी फोटोकॉपी है?
+
+Caller
+Virginal copies.
+
+Agent
+जी, ठीक है। क्या आपके पास ओरिजिनल पेपर्स खुद मौजूद हैं, या सिर्फ उनकी फोटोकॉपी है?
+
+Caller
+I have original copies
+
+Caller
+in my own.
+
+Agent
+जी, ठीक है। आपको कितने लोन की ज़रूरत है?
+
+Caller
+Sixty lakh.
+
+Agent
+ठीक है। आप क्या काम करते हैं?
+
+Caller
+Basically, I'm engineer.
+
+Agent
+जी, ठीक है। आपकी इनकम बैंक अकाउंट में आती है या कैश में?
+
+Caller
+So, basically, I get online. Through my bank account.
+
+Agent
+जी, ठीक है। आपकी प्रॉपर्टी की अभी की अंदाज़न मार्केट वैल्यू क्या है?
+
+Caller
+Around eighty lakhs.
+
+Agent
+जी, ठीक है। लोन के लिए आप कितने साल का समय चाहते हैं? हमारे पास तीन से पंद्रह साल तक के ऑप्शन हैं।
+
+Caller
+Ten ten year.
+
+Agent
+जी, ठीक है। अब हमारे सीनियर लोन एक्सपर्ट आपको जल्द ही कॉल करेंगे और आपको ब्याज दरों की पूरी जानकारी देंगे। हमसे बात करने के लिए बहुत-बहुत शुक्रिया।
